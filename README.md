@@ -1,5 +1,7 @@
 # prompt-change-control
 
+[![ci](https://github.com/andrew-myers-collab/prompt-change-control/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/prompt-change-control/actions/workflows/ci.yml)
+
 Prompts and AI skills change the behavior of a system as much as code does, but they often go live with no record of what changed, who approved it, or what test evidence exists. `pcc` keeps a register of controlled prompts and skills, fixes each released version by a content hash, shows diffs, and runs a release gate. The gate checks the required approver roles and the test evidence for that exact content. Python 3, standard library only.
 
 ## Quick start
